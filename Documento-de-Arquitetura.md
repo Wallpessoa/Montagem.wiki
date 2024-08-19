@@ -27,4 +27,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e Contro
 |UC04 - Solicitar autorização        |Usuário solicita autorização para ter posse das chaves.                                        |          
 |UC05 - Autorizar posse das chaves   |Solicitar a posse das chaves.                                                                  |
 |UC06 - Retirar posse das chaves     |Realizar a devolução das chaves.                                                               |
-|UC07 - Mover chave                  |Informar,editar,atualizar a posse das chaves.                                                  |                                  
+|UC07 - Mover chave                  |Informar,editar,atualizar a posse das chaves.                                                  |    
+
+# 3.Visão logica
+## 3.1 Classes      
+![Diagrama de caso de uso-Página-1-Página-1 drawio](https://github.com/user-attachments/assets/a495ad5f-f06e-4b2b-8aec-8786965e1645)
+## 3.2 Colaboração entre classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar dentro do sistema.
+### 3.3 Cartão CRC 
+
+                    
