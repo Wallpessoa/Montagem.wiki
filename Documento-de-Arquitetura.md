@@ -34,8 +34,20 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e Contro
 ![Diagrama de caso de uso-Página-1-Página-1 drawio](https://github.com/user-attachments/assets/a495ad5f-f06e-4b2b-8aec-8786965e1645)
 ## 3.2 Colaboração entre classes
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar dentro do sistema.
-### 3.3 Cartão CRC 
+### 3.2.1 Cartão CRC 
 
            
 ![foto](https://github.com/user-attachments/assets/ba88c432-d63d-43e4-8d89-61e265faa63c)
-         
+
+###  3.2.2 Lógica de responsabilidade
+**Classe**: Posse
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+- Verificar se o usuário existe.
+- Criar objeto usuário.
+- Verificar se a chave(código) existe.
+- Criar objeto chave.
+- Verificar se a chave esta disponível.
+- Verificar se o usuário te autorização.
+- Add data de entrega da chave
+- Mudar a chave para indisponível.
+
