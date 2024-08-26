@@ -50,4 +50,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e Contro
 - Verificar se o usuário te autorização.
 - Add data de entrega da chave
 - Mudar a chave para indisponível.
+**Responsabilidade&**: retirar() - retirar posse de uma chave para um usuário.
+- Verificar se a chave existe.
+- Informa a data da entrega da chave.
+- Mudar o status da posse da chave para disponível.
+
 
