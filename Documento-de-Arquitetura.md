@@ -40,6 +40,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e Contro
 ![foto](https://github.com/user-attachments/assets/ba88c432-d63d-43e4-8d89-61e265faa63c)
 
 ###  3.2.2 Lógica de responsabilidade
+
 **Classe**: Posse
 **Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 - Verificar se o usuário existe.
@@ -48,11 +49,24 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e Contro
 - Criar objeto chave.
 - Verificar se a chave esta disponível.
 - Verificar se o usuário te autorização.
+- validar usuário com senha.
 - Add data de entrega da chave
 - Mudar a chave para indisponível.
-**Responsabilidade&**: retirar() - retirar posse de uma chave para um usuário.
-- Verificar se a chave existe.
-- Informa a data da entrega da chave.
-- Mudar o status da posse da chave para disponível.
 
+**Responsabilidade&**: retirar() - retirar posse de uma chave para um usuário.
+- Verificar se a chave(código) existe.
+- Add data de devolução da chave
+- Mudar a chave para disponível.
+
+**Responsabilidade&**: pesquisar() - pesquisar a posse da chave de um usuário.
+- Se a chave for informada, Verificar se a chave existe.
+- Exibir os dados de Usuário que está com a chave.
+- Caso contrario, se um usuário for informado, verificar se esse usuário existe.
+- Exibir os dados da Chave que está de posse de usuário.
+
+**Responsabilidade&**: emAberto() - Listar todas as chaves não devolvidas.
+
+**Responsabilidade&**: notificar() - Gerar notificação para todos usuários que não devolveram as chaves .
+
+**Responsabilidade&**: transferir() - Transferir a posse de uma chave para outro usuário.
 
